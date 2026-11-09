@@ -17,12 +17,14 @@ public class Complex {
 
     public override string ToString() {
         
-        throw new NotImplementedException();
+       return re + " + " + im + "i";
     }
 
     public double Abs() {
-        int abs=Math.Sqrt(re*re+im*im);
-        throw new NotImplementedException();
+        double abs=Math.Sqrt(re*re+im*im);
+        return abs;
+
+        
     }
 
     public Complex Plus(Complex b) {
@@ -32,8 +34,8 @@ public class Complex {
 
     public Complex Times(Complex b) {
         return new Complex((re *b.re - (im*b.im)) +((re*b.im)+(im*b.re)));
+
         
-        throw new NotImplementedException();
     }
 
 
@@ -42,6 +44,5 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
     }
 }
