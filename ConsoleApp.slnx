@@ -8,6 +8,9 @@
     <Project Path="src/Uebung_2_3/Uebung_2_3.csproj" />
     <Project Path="src/Uebung_2_4/Uebung_2_4.csproj" />
     <Project Path="src/Uebung_3_1/Uebung_3_1.csproj" />
+    <Project Path="src/Uebung_4_1/Uebung_4_1.csproj" />
+    <Project Path="src/Uebung_4_2/Uebung_4_2.csproj" />
+    <Project Path="src/Uebung_4_3/Uebung_4_3.csproj" />
   </Folder>
   <Project Path="src/HelloWorld/HelloWorld.csproj" />
 </Solution>
