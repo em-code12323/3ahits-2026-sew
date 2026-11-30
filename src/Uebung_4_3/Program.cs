@@ -8,6 +8,15 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Hello, World!");
+        Console.WriteLine(umkehren("hallo"));
+    }
+    tatic string Umkehren(string text)
+    {
+        string ret = "";
+        foreach (char c in text)
+        {
+            ret = c + ret;
+        }
+        return ret;
     }
 }
